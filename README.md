@@ -2,7 +2,7 @@
 
 A local Windows calendar and memo board with a Simplified Chinese interface.
 
-**[下载 Windows 版](https://github.com/taiyuxx/monthkeys/releases/latest/download/MonthKeys-Windows.zip)** · [查看版本与校验值](https://github.com/taiyuxx/monthkeys/releases/latest)
+**[下载 Windows 版](https://github.com/taiyuxiang/monthkeys/releases/latest/download/MonthKeys-Windows.zip)** · [查看版本与校验值](https://github.com/taiyuxiang/monthkeys/releases/latest)
 
 解压后双击 `MonthKeys.exe` 即可使用，无需安装或登录。界面为简体中文，使用 Windows 本地时间。日程提醒只在日历窗口运行时触发。
 
