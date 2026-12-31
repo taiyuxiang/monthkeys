@@ -1,0 +1,10 @@
+# Keep local calendar data, builds and workstation files out of this repository.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/app.manifest
+!/build.ps1
+!/monthkeys.ico
+!/Shell.xaml
+!/*.cs
